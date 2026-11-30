@@ -1,7 +1,7 @@
 # Sean Malloy's Dotfiles
 
 ## Install Instructions
-### Linux (Fedora 37)
+### Linux (Fedora 45)
 #### Run Install
 ```
 $ mkdir -p ~/tech/usr/local/bin
