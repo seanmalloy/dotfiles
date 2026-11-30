@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+exec env -u SSH_AUTH_SOCK ssh-keygen "$@"

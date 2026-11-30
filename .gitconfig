@@ -16,4 +16,12 @@
 [push]
 	default = nothing
 [user]
-	signingkey = 0xA218732AB06000AF
+	signingkey = ~/.ssh/id_ed25519_sk.pub
+[gpg]
+	format = ssh
+[commit]
+	gpgsign = true
+[tag]
+	gpgsign = true
+[gpg "ssh"]
+	program = ~/tech/usr/local/bin/git-sign-ssh-no-agent
